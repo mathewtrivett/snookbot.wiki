@@ -1,6 +1,3 @@
-
-## Features
-
 ### Check in
 
 #### Snookbot checkin script
