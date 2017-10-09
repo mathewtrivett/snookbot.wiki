@@ -2,10 +2,9 @@
 
 #### Snookbot checkin script
 
-```
-Question 1: "{ Morning | Afternoon | Howdy | Other random greetings } {name}, { how are you feeling? | are you ok? }"
-Response:
-(pick an emoji response)
+
+1. Question 1: "{ Greeting } {name}, { how are you feeling? | are you ok? }"
+Response (pick an emoji response):
 + "sunny" : 🌞,
 + "partially sunny": 🌥,
 + "cloudy": ☁️,
@@ -32,8 +31,6 @@ This will output: { This morning | In the afternoon | All day (if both yes)| Not
 
 Option 4: "What are you thinking about today?"
 Options: What ever you want.
-```
-
 
 **Scenario: @snookbot checks in with you**
 
