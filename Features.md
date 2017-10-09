@@ -4,8 +4,9 @@
 
 > { Greeting } {name}, { how are you feeling? | are you ok? }
 + "sunny" : 🌞,
-+ "partially sunny": 🌥,
++ "a little sunny": 🌥,
 + "cloudy": ☁️,
++ "foggy": 🌫,
 + "rainy": 🌧,
 + "stormy": ⛈
 
