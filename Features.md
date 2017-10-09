@@ -4,12 +4,14 @@
 
 ```
 Question 1: "{ Morning | Afternoon | Howdy | Other random greetings } {name}, { how are you feeling? | are you ok? }"
-Options (pick an emoji response): {
-    "sunny" : 🌞,
-    "cloudy": 🌥,
-    "rainy": 🌧,
-    "stormy": ⛈
-}
+Response:
+(pick an emoji response)
++ "sunny" : 🌞,
++ "partially sunny": 🌥,
++ "cloudy": ☁️,
++ "rainy": 🌧,
++ "stormy": ⛈
+
 
 If you choose rainy or stormy, then @snookbot will ask you "Would you like me to let your Snook buddy know?" { Sure | No thanks | No, but could you let X person know } if sure snookbot private message your snook buddy.
 
