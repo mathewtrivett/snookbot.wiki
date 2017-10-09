@@ -77,7 +77,7 @@ Free text response
 + Then @snookbot won't store any data for you
 
 
-#### Interruptable
+## Interruptable
 
 **Scenario: Finding out who is interruptable today**
 
@@ -103,7 +103,7 @@ Example response:
 ```Example reponse: **Mat** and **Victoria** are interruptable right now.```
 
 
-#### Weather report
+## Weather report
 
 **Scenario: Getting a Snook weather report**
 
@@ -159,7 +159,7 @@ min = stormy, mode = cloudy, max = sunny -
 ```
 
 
-#### Next free
+## Next free
 
 **Scenario: Find out when one or more co-workers are next free for a check in**
 
