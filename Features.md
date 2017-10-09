@@ -2,19 +2,28 @@
 
 #### Snookbot checkin script
 
-
-1. Question 1: "{ Greeting } {name}, { how are you feeling? | are you ok? }"
-Response (pick an emoji response):
+> { Greeting } {name}, { how are you feeling? | are you ok? }
 + "sunny" : 🌞,
 + "partially sunny": 🌥,
 + "cloudy": ☁️,
 + "rainy": 🌧,
 + "stormy": ⛈
 
+If you choose rainy or stormy, then @snookbot will ask:
 
-If you choose rainy or stormy, then @snookbot will ask you "Would you like me to let your Snook buddy know?" { Sure | No thanks | No, but could you let X person know } if sure snookbot private message your snook buddy.
+> "Sorry to hear you're having a spot of bad weather. Would you like me to let your Snook buddy know?"
++ Sure, Yep, yes
++ No, Nope, nah
++ Let @name know
 
-    "Looks like {name} is having a { rainy | stormy } day today, maybe check the weather with them in an hour or so? Perhaps its just a shower."
+If Yes @snookbot will private message your snook buddy:
+> Looks like {name} is having a { rainy | stormy } day today, maybe check the weather with them in an hour or so? Perhaps its just a shower.
+
+If No:
+> Oh well looks like sun is on the horizon, let's hope these clouds blows over soon.
+
+If let @name know:
+Will message @name instead of your Snook buddy.
 
 If you have more than a few consecutive stormy or rainy days, then @snookbot will message your line manager.
 
