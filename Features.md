@@ -27,20 +27,30 @@ Will message @name instead of your Snook buddy.
 
 If you have more than a few consecutive stormy or rainy days, then @snookbot will message your line manager.
 
-    "{ name } has had { X } stormy days out of the past two weeks. Perhaps book in some time with them to see they are ok?",
-    "{ name } has had { X } rainy days in a row this last week. Perhaps book in some time with them to see they are ok?"
+> { name } has had { X } stormy days out of the past two weeks. Perhaps book in some time with them to see they are ok?
+> { name } has had { X } rainy days in a row this last week. Perhaps book in some time with them to see they are ok?
 
-Question 2: "Are you interruptable this morning?"
-Options: { Yes | No }
+> Are you interruptable this morning?
++ Yes, yup, sure
++ No, nah, no
 
-Question 3:"Are you interruptable this afternoon?"
-Options: { Yes | No }
+> How about this afternoon?
++ Yes, yup, sure
++ No, nah, no
 
-This will output: { This morning | In the afternoon | All day (if both yes)| Not today (if both no) }
+This will output: 
+{ This morning | In the afternoon | All day (if both yes)| Not today (if both no) }
 
-Option 4: "What are you thinking about today?"
-Options: What ever you want.
+> Where are you going to be today?
+Free text response
 
+> What are you working on today?
+Free text response
+
+> What are you thinking about today?
+Free text response
+
+------
 **Scenario: @snookbot checks in with you**
 
 + Given it's a working day
